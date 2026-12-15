@@ -15,7 +15,7 @@ class Employee(models.Model):
     hired_at = models.DateField()
     department = models.ForeignKey(
         Department,
-        on_delete=models.SET_NULL,
+        on_delete=models.PROTECT,
         null=True,
         blank=True,
         related_name="employees",

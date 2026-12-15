@@ -9,3 +9,4 @@ admin.site.register(Department)
 class EmployeeAdmin(admin.ModelAdmin):
     list_display = ("full_name", "position", "department")
     list_filter = ("department",)
+    search_fields = ("full_name",)
